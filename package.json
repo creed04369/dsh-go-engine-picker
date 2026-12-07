@@ -1,0 +1,50 @@
+{
+  "name": "dsh-go-engine-picker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "lib/index.js",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "换引擎",
+      "en": "Engine picker"
+    },
+    "icon": "web-search",
+    "contributes": {
+      "composer.actions": [
+        {
+          "id": "engine",
+          "label": {
+            "zh": "换引擎",
+            "en": "Engine"
+          },
+          "icon": "web-search"
+        }
+      ],
+      "panels": [
+        {
+          "id": "engines",
+          "title": {
+            "zh": "换引擎",
+            "en": "Engine picker"
+          },
+          "icon": "web-search",
+          "presentation": "sheet",
+          "placement": [
+            "chat.panel",
+            "features"
+          ]
+        }
+      ]
+    }
+  }
+}
